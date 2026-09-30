@@ -100,6 +100,38 @@ function PortfolioSitePreview({ url, title }: { url: string; title: string }) {
 
 const projects = [
   {
+    title: 'SABA-OC',
+    industry: 'Legal association',
+    improved: (
+      <>
+        A public site in front of <strong>Wild Apricot</strong>—membership and payments stay there—replacing a short{' '}
+        <strong>Squarespace</strong> page with events, leadership, gallery, and sponsorship, a <strong>Netlify</strong>{' '}
+        contact form, mobile layouts, and technical <strong>SEO</strong> (structured data, Open Graph, sitemap).
+      </>
+    ),
+    outcome:
+      'Attorneys, students, and sponsors can see who the chapter is, what is next, and how to join or partner—without a single scrolling page standing in for the organization.',
+    stack: [
+      'Squarespace → custom site',
+      'Website design',
+      'Copywriting',
+      'Mobile optimization',
+      'SEO',
+      'Events & membership',
+      'Sponsorship',
+    ],
+    techStack: [
+      'Next.js',
+      'React',
+      'TypeScript',
+      'Tailwind CSS',
+      'Framer Motion',
+      'Lucide React',
+      'Netlify',
+    ],
+    url: 'https://saba-oc.netlify.app/',
+  },
+  {
     title: 'Pristine Construction',
     industry: 'Construction & remodeling',
     improved: (
@@ -213,9 +245,8 @@ export default function Portfolio() {
             <h2 className="mt-7 font-[family-name:var(--font-display)] text-[clamp(3rem,5.85vw,4.875rem)] font-semibold leading-[1.02] tracking-[-0.022em] text-[color:color-mix(in_srgb,var(--color-dd-text)_62%,#0a0908)]">
               Selected work with{' '}
               <span className="font-normal italic text-[color:var(--color-dd-accent)]">
-                industry context, outcomes, and craft
+                industry context, outcomes, and craft.
               </span>
-              —not a thumbnail wall.
             </h2>
           </div>
           <p
