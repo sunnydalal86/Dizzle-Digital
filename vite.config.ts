@@ -11,7 +11,7 @@ function resolveOgOrigin(): string {
   const netlifyUrl = process.env.URL?.trim();
   if (netlifyUrl) return netlifyUrl.replace(/\/$/, '');
 
-  return 'https://dizzledigital.netlify.app'.replace(/\/$/, '');
+  return 'https://dizzledigital.com'.replace(/\/$/, '');
 }
 
 const ogOrigin = resolveOgOrigin();
